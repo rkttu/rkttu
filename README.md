@@ -4,6 +4,8 @@
   <a href="README.ko.md">🇰🇷 한국어</a> | <strong>🇺🇸 English</strong>
 </p>
 
+<p align="center"><a href="PORTFOLIO.md">Open-source portfolio (한국어)</a></p>
+
 <p align="center">
   <strong>Software Engineer · Documentation Engineer · Microsoft MVP since 2009</strong><br/>
   <em>Open-source dev tools bridging .NET, Cloud & AI · Korea's largest .NET community leader</em>
