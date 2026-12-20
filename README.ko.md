@@ -4,6 +4,8 @@
   <strong>🇰🇷 한국어</strong> | <a href="README.md">🇺🇸 English</a>
 </p>
 
+<p align="center"><a href="PORTFOLIO.md">오픈소스 포트폴리오</a></p>
+
 <p align="center">
   <strong>소프트웨어 엔지니어 · 도큐먼트 엔지니어 · Microsoft MVP (2009~)</strong><br/>
   <em>.NET, 클라우드, AI를 잇는 오픈소스와 개발 도구를 만들고, 한국 최대 규모 .NET 커뮤니티를 이끕니다.</em>
